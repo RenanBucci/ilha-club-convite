@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ILHA CLUB — Summer Birthday 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{--blush:#fbd9df;--gum:#ee6f9e;--berry:#b92f62;--sky:#bfe3f2;--pool:#5cc6df;--teal:#0f8c96;--deep:#0d5f6b;--sand:#f4e7d3;--white:#fffaf4;--cherry:#d63a3a;--lime:#d3dc8c;--ink:#3b2a35;
+--d:'Bricolage Grotesque',system-ui,sans-serif;--h:'Instrument Serif',Georgia,serif;--b:'Bricolage Grotesque',system-ui,sans-serif;--m:'DM Mono',ui-monospace,monospace;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--white);color:var(--ink);font:16px/1.6 var(--b);overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.16;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .8 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+svg{display:block;max-width:100%}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px dashed var(--berry);outline-offset:3px}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}
+.cap{font:700 11px/1.6 var(--b);letter-spacing:.16em;text-transform:uppercase}
+h1,h2,h3,h4{font-family:var(--d);font-weight:400;line-height:.98;letter-spacing:-.015em}
+h2{font-size:clamp(48px,9vw,108px)}
+em{font-family:var(--h);font-style:normal;letter-spacing:0;color:var(--berry);font-size:.92em}
+.script{font-family:var(--h);line-height:1.15}
+section{padding:96px 0;position:relative}
+section[id],div[id]{scroll-margin-top:60px}
+/* ondas entre seções */
+.wave{position:relative}
+.wave::before{content:"";position:absolute;left:0;right:0;top:-17px;height:18px;background:var(--bg);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='18'%3E%3Cpath d='M0 18V9C18-3 18-3 36 9s18 12 36 0v9Z'/%3E%3C/svg%3E") repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='18'%3E%3Cpath d='M0 18V9C18-3 18-3 36 9s18 12 36 0v9Z'/%3E%3C/svg%3E") repeat-x}
+.wave{background:var(--bg)}
+.stripes{background:repeating-linear-gradient(90deg,var(--blush) 0 26px,var(--white) 26px 52px)}
+nav{position:sticky;top:0;z-index:40;background:var(--white);border-bottom:1.5px solid var(--gum);display:flex;align-items:center;gap:18px;padding:8px 18px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav strong{font:400 24px var(--h);color:var(--berry);margin-right:auto;text-decoration:none}
+nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{border-color:var(--gum)}
+.btn{display:inline-block;font:700 12px var(--b);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:14px 20px;border:1.5px solid var(--berry);border-radius:40px;cursor:pointer;color:var(--berry);background:var(--white);transition:transform .25s,box-shadow .25s}
+.btn.hot{background:var(--berry);color:#fff}
+.btn:hover{transform:translateY(-3px) rotate(-1.5deg);box-shadow:0 6px 0 var(--blush)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+/* adesivos recortados */
+.stk{position:absolute;pointer-events:none;filter:drop-shadow(0 6px 5px rgba(80,30,55,.18));overflow:visible}
+.cut{fill:var(--white);stroke:var(--white);stroke-width:13;stroke-linejoin:round;stroke-linecap:round}
+.l{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.bob{animation:bob 5s ease-in-out infinite}
+.sway{animation:sway 6s ease-in-out infinite;transform-origin:50% 100%}
+.drift{animation:drift 9s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{translate:0 9px;rotate:-3deg}}
+@keyframes sway{50%{rotate:5deg}}
+@keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+@keyframes run{to{transform:translateX(-50%)}}
+/* envelope */
+.open{padding:0;height:340vh;background:var(--sky)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.env{position:absolute;left:50%;top:54%;width:min(88vw,500px);aspect-ratio:10/7;transform:translate(-50%,-50%);perspective:1100px}
+.env>*{position:absolute;inset:0}
+.back{background:var(--berry);border-radius:8px;box-shadow:0 22px 40px rgba(13,95,107,.28)}
+.flap{height:60%;bottom:auto;transform-origin:50% 0;z-index:5;filter:drop-shadow(0 4px 3px rgba(80,20,50,.22))}
+.flap i{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,54% 96%,50% 100%,46% 96%);background:#f58db3}
+.pocket{z-index:4;pointer-events:none}
+.pocket svg{width:100%;height:100%}
+.seal{position:absolute;inset:auto;left:50%;top:60%;width:23%;z-index:6;translate:-50% -50%;border:0;background:none;cursor:pointer}
+.title{position:absolute;left:0;right:0;top:calc(54% - min(31vw,175px) - 108px);text-align:center;z-index:2;padding:0 16px}
+.title h1{font-size:clamp(54px,14vw,92px);color:var(--deep);line-height:.9}
+.title p{color:var(--deep)}
+.hint{position:absolute;left:0;right:0;bottom:max(20px,env(safe-area-inset-bottom));text-align:center;color:var(--deep);z-index:8}
+.hint span{display:block;font-size:24px;animation:bob 2s infinite}
+.skip{position:absolute;right:14px;top:62px;z-index:12;color:var(--deep)}
+.letter{position:absolute;left:50%;top:50%;width:min(92vw,470px);z-index:3;background:var(--white);padding:clamp(16px,3svh,34px) clamp(18px,5vw,36px);border:6px solid var(--blush);outline:2px dashed var(--gum);outline-offset:-12px;font-size:clamp(12px,min(1.85svh,3.8vw),16px);line-height:1.45;text-align:center;box-shadow:0 14px 30px rgba(80,30,55,.2);transform:translate(-50%,-50%)}
+.letter p{margin-top:.65em}
+.letter h2{font:400 2.5em/1 var(--h);color:var(--berry)}
+.letter .bye{font:400 1.65em var(--h);color:var(--berry)}
+.js .letter{visibility:hidden}
+.static .open{height:auto}
+.static .stage{position:relative;height:auto;padding:80px 0 60px;display:flex;flex-direction:column;align-items:center;gap:30px}
+.static .title,.static .env,.static .letter{position:relative;left:auto;top:auto;transform:none;visibility:visible;opacity:1}
+.static .env>*{position:absolute}
+.static .hint,.static .skip{display:none}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding-top:60px;padding-bottom:90px;align-items:center}
+.hero h1{font-size:clamp(86px,15vw,180px);color:var(--teal);line-height:.84}
+.hero h1 span{display:block}
+.hero h1 .a{font:400 .25em/1.2 var(--h);rotate:-4deg;color:var(--berry);margin-bottom:.4em}
+.hero h1 .c{color:var(--gum);padding-left:.6em}
+.dates{display:flex;align-items:center;gap:14px;margin-top:26px;flex-wrap:wrap}
+.dates b{font:400 clamp(56px,8vw,86px)/.85 var(--d)}
+.poster{position:relative;background:var(--white);padding:14px;rotate:1.6deg;border:7px solid var(--lime);border-radius:44% 56% 48% 52%/6% 5% 6% 5%;box-shadow:0 16px 30px rgba(80,30,55,.16)}
+.poster>svg{border-radius:20px;width:100%}
+.poster figcaption{display:flex;justify-content:space-between;gap:10px;padding:10px 8px 0}
+.stamp{position:absolute;width:128px;height:128px;right:-14px;top:-40px;animation:spin 26s linear infinite}
+.ink{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ribbon{background:var(--gum);color:#fff;overflow:hidden;rotate:-1.4deg;scale:1.04;padding:10px 0;white-space:nowrap;position:relative;z-index:3}
+.ribbon div{display:inline-block;animation:run 34s linear infinite;font:400 28px var(--h)}
+/* contagem */
+.count{--bg:var(--teal);color:var(--white);text-align:center}
+.count em{color:var(--blush)}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(7px,2vw,22px);margin-top:36px}
+.clock div{background:var(--white);color:var(--deep);padding:18px 2px 14px;border-radius:48% 52% 46% 54%/22% 20% 24% 22%;border:5px solid var(--sky)}
+.clock div:nth-child(odd){rotate:-2deg}.clock div:nth-child(even){rotate:2deg}
+.clock b{display:block;font:400 clamp(36px,10vw,118px)/1 var(--d);font-variant-numeric:tabular-nums}
+.clock span{font-size:10px}
+/* roteiro */
+.lead{font:400 clamp(24px,4vw,34px) var(--h);color:var(--teal);margin-top:8px}
+.diary{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px;align-items:start}
+.day{position:relative;padding:34px 22px 26px;border-radius:24px;border:2px solid var(--c);background:var(--bg2);--c:var(--gum);box-shadow:inset 0 0 0 7px var(--white)}
+.day .n{font:400 clamp(86px,10vw,130px)/.8 var(--d);color:var(--c)}
+.day h3{font-size:34px;margin:12px 0 2px}
+.day ol{list-style:none;margin-top:18px}
+.day li{padding:10px 0;border-top:1.5px dashed var(--c)}
+.day li b{display:block;font-size:12px;letter-spacing:.08em;color:var(--deep)}
+.note{background:var(--white);border-radius:16px;padding:14px 16px;margin-top:16px;font:400 20px/1.35 var(--h);color:var(--berry)}
+.day details{margin-top:14px;background:var(--white);border-radius:14px;padding:10px 14px}
+.day summary{cursor:pointer;font-weight:700}
+.day details p{margin-top:10px;font-size:14px}
+.d1{--bg2:#ffe9ee;rotate:-1.2deg}
+.d2{--bg2:#fff1d6;--c:#d98a1f;margin-top:50px}
+.d3{--bg2:#dff2f8;--c:var(--teal);rotate:1.2deg;margin-top:14px}
+.fine{margin-top:34px;max-width:700px;font-size:14px}
+/* hotel */
+.place{--bg:var(--sand)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.facts div{background:var(--white);border-radius:16px;padding:12px 14px}
+.facts dt{color:var(--teal)}.facts dd{font:400 22px/1.15 var(--d)}
+.collage{position:relative;min-height:480px}
+.frame{position:absolute;background:#fff;padding:10px 10px 8px;box-shadow:0 12px 24px rgba(80,40,30,.18)}
+.frame .art,.frame img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.frame figcaption{font:400 19px var(--h);padding-top:4px;text-align:center}
+.f1{width:74%;left:0;top:0;rotate:-3deg}
+.f2{width:64%;right:0;bottom:0;rotate:3.5deg}
+.tape{position:absolute;width:86px;height:24px;background:rgba(238,111,158,.6);top:-12px;left:38%;rotate:-5deg}
+/* quartos */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0}
+.tabs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.group{margin-top:44px}
+.group>h3{font-size:clamp(32px,5vw,50px);border-bottom:2px dashed var(--gum);padding-bottom:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:30px;margin-top:28px}
+.room{border-radius:24px;overflow:hidden;background:#fff;border:2px solid var(--blush);display:flex;flex-direction:column;box-shadow:0 10px 24px rgba(120,50,80,.09)}
+.js .room.in:hover{transform:translateY(-6px)}
+.room .top{position:relative}
+.room .top svg,.room .top img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.qty{position:absolute;right:12px;top:12px;background:var(--white);border-radius:30px;padding:5px 12px;rotate:4deg;color:var(--berry)}
+.room .body{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.room h4{font-size:31px}
+.units{display:flex;gap:6px;flex-wrap:wrap}
+.units span{border:1.5px dashed var(--teal);color:var(--deep);border-radius:30px;padding:2px 12px;font-size:13px}
+.price{font:400 52px/1 var(--d);color:var(--berry)}
+.pay{border-top:1.5px dashed var(--gum);padding-top:12px;margin-top:auto}
+.pay div{display:flex;justify-content:space-between;gap:10px}
+.payband{background:var(--deep);color:var(--white);padding:30px;border-radius:28px;margin-top:50px}
+.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.totals b{display:block;font:400 clamp(30px,4vw,48px)/1.1 var(--d);color:var(--blush)}
+/* prazo */
+.deadline{--bg:var(--gum);color:#fff;text-align:center}
+.deadline .box{background:var(--white);color:var(--ink);max-width:760px;margin:auto;padding:40px 22px;border-radius:40px;outline:3px dashed var(--white);outline-offset:9px}
+.deadline h3{font-size:clamp(34px,6vw,60px);color:var(--berry);margin:16px 0}
+#left{font:700 clamp(18px,4vw,26px) var(--b);color:var(--deep);margin-top:20px;font-variant-numeric:tabular-nums}
+/* confirmação */
+.finder{--bg:var(--blush)}
+.ticket{background:var(--white);padding:28px 22px;border-radius:24px;border:2px solid var(--gum);rotate:-.6deg}
+.ticket label{display:block;margin-top:16px}
+.ticket input:not([type=checkbox]),.ticket select{width:100%;font:500 17px var(--b);padding:11px 0;border:0;border-bottom:2px solid var(--gum);background:transparent;color:var(--ink);border-radius:0}
+.ticket .check{display:flex;gap:12px;font-size:14px;align-items:flex-start}
+.check input{width:22px;height:22px;flex:none;accent-color:var(--berry);margin-top:2px}
+#result{margin-top:16px}
+#result textarea{width:100%;min-height:210px;font:14px/1.5 var(--b);padding:12px;border-radius:12px;border:1.5px dashed var(--teal);margin:8px 0;color:var(--ink);background:#fff}
+/* dicas */
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px;margin-top:40px}
+.tips div{background:var(--sky);padding:22px 14px;text-align:center;border-radius:46% 54% 50% 50%/24% 22% 28% 26%;font-weight:500;color:var(--deep)}
+.tips div:nth-child(3n+2){background:var(--blush);color:var(--berry)}
+.tips div:nth-child(3n){background:var(--sand)}
+.tips i{display:block;font-style:normal;font-size:30px}
+footer{--bg:var(--deep);color:var(--white);padding:80px 0 50px;text-align:center}
+footer h2 em{color:var(--blush)}
+.js .rv{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ===== letra da 1ª versão, depois da abertura ===== */
+.v1{--b:'Bricolage Grotesque',system-ui,sans-serif;font-family:var(--b)}
+.v1 h2,.v1 h3,.v1 h4,.v1 .price,.v1 .totals b,.v1 .clock b,.v1 .facts dd,.v1 .day .n{font-family:var(--b);font-weight:800;letter-spacing:-.035em;line-height:.95}
+.v1 .facts dd{letter-spacing:-.01em;line-height:1.15}
+.v1 em,.v1 .script,.v1 .lead,.v1 .note,.v1 .frame figcaption{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.v1 em{font-size:1em}
+.v1 .cap,.v1 .btn{font-family:'DM Mono',ui-monospace,monospace;font-weight:500}
+/* diário quadrado */
+.diary{gap:18px}
+.day{border:1.5px solid #1b1d2a;border-radius:0;box-shadow:none;background:var(--bg2);color:#1b1d2a;padding:24px;--c:#1b1d2a}
+.d1{--bg2:#f6dc7a;rotate:-1.5deg}.d2{--bg2:#e58f98;--c:#1b1d2a;margin-top:60px}.d3{--bg2:#6f7536;--c:#f4efe3;color:#f4efe3;rotate:1.5deg;margin-top:20px}
+.v1 .day h3{font-size:30px;margin:18px 0 8px}
+.day li b{color:inherit}
+.day details{border-radius:0;border:1.5px solid #1b1d2a;background:#fffaf4;color:#1b1d2a}
+.note{border-radius:0;color:#1b1d2a;font-size:21px}
+.bday{margin-top:60px;border:1.5px solid #1b1d2a;background:#fffaf4;padding:24px}
+.bday .clock{margin-top:18px;gap:0;border-top:1.5px solid #1b1d2a}
+.bday .clock div{rotate:none;border:0;border-right:1.5px solid #1b1d2a;border-radius:0;background:none;color:#1f47b8}
+.bday .clock div:last-child{border:0}
+.v1 .bday .clock b{font-size:clamp(36px,9vw,96px)}
+/* qual é o meu quarto */
+.finder2{--bg:#e58f98;color:#1b1d2a}
+.finder2 em{color:#1b1d2a}
+.finder2 .ticket{background:#f4efe3;border:1.5px solid #1b1d2a;border-radius:0;rotate:-1deg}
+.finder2 .ticket input{font:600 24px var(--b);border-bottom-color:#1b1d2a}
+.finder2 #qres{margin-top:20px;min-height:60px}
+.hit{border:1.5px solid #1b1d2a;padding:16px;margin-top:12px;background:#f6dc7a}
+/* final */
+footer{--bg:#1b1d2a;color:#f4efe3;text-align:left;padding:70px 0 40px}
+footer h2,footer.v1 em{color:#f6dc7a}
+
+/* só fontes da 1ª versão */
+h1,h2,h3,h4,.v1 .letter h2{font-family:var(--d);font-weight:800;letter-spacing:-.035em}
+.v1 .title h1,.v1 .hero h1{font-weight:800;letter-spacing:-.045em}
+.hero h1{font-size:clamp(80px,13vw,168px)}
+nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .letter h2{font-family:var(--h);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.v1 .letter h2{font-size:2.7em}
+.cap,.btn{font-family:var(--m);font-weight:500}
+.dates b,.price,.v1 .price,.clock b{font-family:var(--d);font-weight:800;letter-spacing:-.045em}
+.price{font-size:44px}
+/* fotos */
+.room .top .duo{display:grid;grid-template-columns:1fr 1fr;gap:3px;aspect-ratio:16/10}
+.room .top .duo img{height:100%;min-height:0;aspect-ratio:auto}
+.frame img{height:auto}
+.collage{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center}
+.collage .frame{position:relative;width:auto;left:auto;right:auto;top:auto;bottom:auto}
+.collage .f1,.collage .f3{grid-column:1/-1}
+.f3{rotate:-1.5deg}
+.extra{list-style:none;font-size:14px;border-top:1.5px dashed var(--gum);padding-top:10px}
+.ticket .row{margin-top:18px}
+.opt{border:1.5px solid #1b1d2a;background:#f6dc7a;padding:16px;margin-top:14px}
+.opt h4{font-size:24px;margin-bottom:6px}
+.opt .btn{margin:8px 6px 0 0;padding:10px 14px}
+.finder2 .ticket label{margin-top:10px}
+.trap{position:absolute;left:-9999px}
+
+/* roteiro mobile: um dia por vez, deslizando */
+.dpills{display:none}
+.diary{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;align-items:start}
+.day{position:relative;padding:22px;border:1.5px solid #1b1d2a;border-radius:0;color:#1b1d2a;box-shadow:none;background:var(--bg2)}
+.day .n{font-size:clamp(84px,12vw,140px);line-height:.8}
+.day h3{font-size:30px;margin:14px 0 2px}
+.d1{--bg2:#f6dc7a;rotate:0deg;margin-top:0}.d2{--bg2:#e58f98;margin-top:0}.d3{--bg2:#6f7536;color:#f4efe3;rotate:0deg;margin-top:0}
+.tl{list-style:none;margin-top:16px}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:10px 0;border-top:1.5px dashed currentColor}
+.tl b{font:500 12px/1.5 'DM Mono',monospace;letter-spacing:.04em}
+.day details{margin-top:14px;background:#fffaf4;color:#1b1d2a;border:1.5px solid #1b1d2a;padding:12px 14px}
+.day summary{cursor:pointer;font-weight:700;min-height:24px}
+.day details p{margin-top:8px;font-size:15px}
+.day .note{margin-top:16px;background:#fffaf4;color:#1b1d2a;padding:14px 16px;font:italic 400 21px/1.3 'Instrument Serif',serif}
+@media(max-width:820px){
+ .dpills{display:flex;gap:8px;margin-top:26px;position:sticky;top:50px;z-index:20;background:var(--white);padding:8px 0}
+ .dpills button{flex:1;font:500 12px 'DM Mono',monospace;letter-spacing:.06em;text-transform:uppercase;padding:12px 4px;border:1.5px solid #1b1d2a;background:var(--white);color:#1b1d2a;min-height:44px}
+ .dpills button[aria-current=true]{background:#1b1d2a;color:#f4efe3}
+ .diary{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:12px -20px 0;padding:0 20px 8px;scrollbar-width:none;align-items:flex-start}
+ .diary::-webkit-scrollbar{display:none}
+ .day{flex:0 0 calc(100vw - 52px);scroll-snap-align:center}
+ .js .day.rv{opacity:1;transform:none}
+ .tl li{grid-template-columns:58px 1fr}
+}
+
+.how{margin:12px 0 0 20px}.how li{margin-top:8px}
+.bug{--bg:#d63a3a;background:#d63a3a;color:#fffaf4}
+.bug h2{color:#fffaf4}.bug h2 em{color:#f6dc7a}
+.bug .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:34px}
+.bug .grid div{background:#fffaf4;color:#1b1d2a;padding:20px;border:1.5px solid #1b1d2a}
+.bug .grid h4{font-size:26px;margin-bottom:8px}
+.bug .grid p{font-size:16px}
+.bug .big{font:italic 400 clamp(24px,5vw,34px)/1.2 'Instrument Serif',serif;margin-top:18px;max-width:720px}
+.bug .fine{color:#fffaf4}
+@media(max-width:820px){.hero,.split,.diary{grid-template-columns:1fr}.d2,.d3{margin-top:0}.diary .day{margin-top:0}.totals{grid-template-columns:1fr}.stamp{width:96px;height:96px;right:-4px}section{padding:70px 0}.open{padding:0}.hero{padding-top:50px}.deskonly{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="v1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="palm" viewBox="0 0 120 150" overflow="visible"><path class="cut" d="M62 52C40 20 14 28 8 54c20-10 36-4 54-2-26-2-44 14-42 42 14-24 28-34 42-42-6 30-12 56-10 86h18c-6-30-4-58-8-86 18 6 34 20 40 40 10-30-12-46-40-42 22-6 36-4 50 8-2-30-28-40-50-6C66 28 52 8 28 10c22 12 28 24 34 42Z"/><path d="M62 52C40 20 14 28 8 54c20-10 36-4 54-2-26-2-44 14-42 42 14-24 28-34 42-42 18 6 34 20 40 40 10-30-12-46-40-42 22-6 36-4 50 8-2-30-28-40-50-6C66 28 52 8 28 10c22 12 28 24 34 42Z" fill="#d3dc8c"/><path class="l" d="M62 52c-6 30-12 56-10 86h18c-6-30-4-58-8-86ZM55 118h13M56 102h11M57 86h9M62 52C48 40 30 40 18 48M62 52C46 58 32 70 24 84M62 52c18 6 30 18 35 32M62 52c16-10 32-8 42 0M62 52C54 34 44 22 34 15"/></symbol>
+ <symbol id="shell" viewBox="0 0 120 110" overflow="visible"><path class="cut" d="M60 100L8 48C10 24 30 30 34 18 44 6 54 18 60 8c6 10 16-2 26 10 4 12 24 6 26 30Z"/><path class="l" d="M60 100L8 48C10 24 30 30 34 18 44 6 54 18 60 8c6 10 16-2 26 10 4 12 24 6 26 30ZM60 94L26 38M60 94L45 24M60 94V22M60 94l15-70M60 94l34-56"/></symbol>
+ <symbol id="drink" viewBox="0 0 100 140" overflow="visible"><path class="cut" d="M14 48h72c0 30-16 44-30 46v28l20 10H24l20-10V94C30 92 14 78 14 48ZM58 48L74 8l18 4"/><path d="M19 62h62c-4 20-17 29-31 29S23 82 19 62Z" fill="#fbd9df"/><path class="l" d="M14 48h72c0 30-16 44-30 46v28l20 10H24l20-10V94C30 92 14 78 14 48ZM58 48L74 8l18 4M19 62q16 7 31 0t31 0"/><circle class="l" cx="22" cy="40" r="15"/><path class="l" d="M22 25v30M7 40h30"/></symbol>
+ <symbol id="star" viewBox="0 0 100 100" overflow="visible"><path class="cut" d="M50 6l11 30 33 3-27 20 10 33-27-20-28 19 11-33L7 38l32-2Z"/><path d="M50 6l11 30 33 3-27 20 10 33-27-20-28 19 11-33L7 38l32-2Z" fill="#f9b9a0"/><path class="l" d="M50 6l11 30 33 3-27 20 10 33-27-20-28 19 11-33L7 38l32-2ZM50 30v1M50 44v1M38 52v1M62 52v1M50 57v1"/></symbol>
+ <symbol id="sun" viewBox="0 0 100 100" overflow="visible"><circle class="cut" cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="23" fill="#ffd978"/><path class="l" d="M50 4v14M50 82v14M4 50h14M82 50h14M18 18l10 10M72 72l10 10M18 82l10-10M72 28l10-10M40 45q3-3 6 0M55 45q3-3 6 0M40 57q10 9 20 0"/></symbol>
+ <symbol id="shades" viewBox="0 0 130 60" overflow="visible"><path class="cut" d="M6 14h52q4 36-26 36T6 14ZM72 14h52q4 36-26 36T72 14ZM58 20q7-8 14 0"/><path d="M10 18h44q0 28-22 28T10 18ZM76 18h44q0 28-22 28T76 18Z" fill="#5cc6df"/><path class="l" d="M6 14h52q4 36-26 36T6 14ZM72 14h52q4 36-26 36T72 14ZM58 20q7-8 14 0M18 24l8-3M84 24l8-3"/></symbol>
+</svg>
+
+<nav class="cap" aria-label="Seções"><strong>Ilha Club</strong><a href="#convite">Convite</a><a href="#contagem">Contagem</a><a href="#hotel">Hotel</a><a href="#quartos">Quartos</a><a href="#meuquarto">Meu quarto</a><a href="#confirmar">Confirmar</a><a href="#dicas">Dicas</a></nav>
+
+<main>
+<section class="open" id="convite">
+ <div class="stage" id="stage">
+  <a class="skip cap" href="#inicio">Pular abertura</a>
+  <div class="title" id="etitle"><h1>Ilha Club</h1><p class="cap">Summer Birthday 2027</p></div>
+  <svg class="stk sway" style="left:3%;bottom:7%;width:min(24vw,150px);color:#0d5f6b" viewBox="0 0 120 150" aria-hidden="true"><use href="#palm"/></svg>
+  <svg class="stk bob" style="right:5%;bottom:9%;width:min(18vw,110px);color:#b92f62" viewBox="0 0 100 140" aria-hidden="true"><use href="#drink"/></svg>
+  <svg class="stk bob deskonly" style="left:11%;top:22%;width:100px;color:#b92f62" viewBox="0 0 100 100" aria-hidden="true"><use href="#sun"/></svg>
+  <svg class="stk sway deskonly" style="right:11%;top:26%;width:110px;color:#b92f62" viewBox="0 0 120 110" aria-hidden="true"><use href="#shell"/></svg>
+  <div class="env" id="env">
+   <div class="back"></div>
+   <div class="pocket"><svg viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L50 42 100 0v68q0 2-2 2H2q-2 0-2-2Z" fill="#ee6f9e"/><path d="M0 70L40 34q10-8 20 0l40 36Z" fill="#f27ca8"/><path d="M0 0L50 42 100 0M2 69l38-35q10-8 20 0l38 35" fill="none" stroke="#fbd9df" stroke-width=".6" stroke-dasharray="2 1.4"/></svg></div>
+   <div class="flap" id="flap"><i></i></div>
+   <button class="seal" id="seal" aria-label="Abrir o convite"><svg viewBox="0 0 100 100"><path d="M50 3q9 0 13 8 10-2 15 6t4 12q9 4 9 13t-6 12q6 8 1 16t-13 8q0 11-9 14t-14-2q-5 8-13 6t-11-9q-10 3-15-5t-3-13q-9-4-8-13t8-12q-6-9 0-16t13-7q0-10 9-13t13 3q4-8 10-8Z" fill="#fffaf4"/><circle cx="50" cy="50" r="34" fill="none" stroke="#0f8c96" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M28 62q11-8 22 0t22 0" fill="none" stroke="#0f8c96" stroke-width="2.5"/><text x="50" y="52" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="27" fill="#b92f62">IC</text><text x="50" y="76" text-anchor="middle" font-size="8" letter-spacing="1" fill="#0f8c96">2027</text></svg></button>
+  </div>
+  <article class="letter" id="letter">
+   <h2>Oie, xuxus!</h2>
+   <p>Preparem os óculos de sol, porque temos um encontro marcado em Ilhabela!</p>
+   <p>Estou organizando um final de semana muito especial para comemorar meu aniversário, e quero dividir esses dias com pessoas que fazem parte da minha vida e que tornam tudo mais divertido.</p>
+   <p>Serão dias de praia, piscina, comidinhas, conversas, risadas e momentos para guardar na memória.</p>
+   <p>Preparei esse cantinho com todas as informações da nossa viagem. Por aqui vocês conseguem conferir a hospedagem, os valores e confirmar a participação.</p>
+   <p>Espero muito vocês comigo!</p>
+   <p class="bye">Beijinhos de luz! 💗</p>
+  </article>
+  <div class="hint cap" id="hint">Role para abrir o convite<span>↓</span></div>
+ </div>
+</section>
+
+<header class="wrap hero" id="inicio">
+ <div class="rv">
+  <h1><span class="a">um aniversário no</span><span>ILHA</span><span class="c">CLUB</span></h1>
+  <div class="dates"><b>05—07</b><div class="cap">março 2027<br>Ilhabela, SP</div></div>
+  <p style="margin-top:22px;max-width:430px;font-size:19px">Três dias de mar, piscina e gente querida. <em style="font-size:28px">Você está na lista.</em></p>
+  <div class="row"><a class="btn hot" href="#quartos">Ver quartos e valores</a><a class="btn" href="#confirmar">Confirmar presença</a></div>
+ </div>
+ <figure class="poster rv">
+  <svg viewBox="0 0 400 480" role="img" aria-label="Ilustração de praia com sol, montanhas, mar, veleiro e guarda-sol">
+   <rect width="400" height="480" fill="#bfe3f2"/>
+   <circle class="drift" cx="285" cy="108" r="52" fill="#ffd978"/>
+   <path d="M0 255C40 220 70 150 118 142c42-6 58 62 94 70 34 8 52-52 96-48 40 4 62 62 92 70v70H0Z" fill="#7fb59a"/>
+   <path d="M0 270c60-8 92-66 142-52 42 12 60 60 122 56 52-4 80-34 136-18v50H0Z" fill="#589d85"/>
+   <rect y="282" width="400" height="140" fill="#5cc6df"/>
+   <g class="drift" fill="none" stroke="#fffaf4" stroke-width="3" stroke-linecap="round"><path d="M30 312q14-8 28 0t28 0M236 334q14-8 28 0t28 0M96 370q14-8 28 0t28 0M300 396q14-8 28 0t28 0"/></g>
+   <path class="ink" d="M196 262v78"/><path class="ink" d="M192 264c-34 22-48 48-52 70h52Z" style="fill:#fffaf4"/><path d="M201 278c24 16 34 36 38 56h-38Z" fill="#ee6f9e"/><path d="M130 340h124c-8 18-22 24-40 24h-52c-18 0-28-10-32-24Z" fill="#d63a3a"/>
+   <path d="M0 420c80-34 150-12 214-8 70 4 118-30 186-14v82H0Z" fill="#f4e7d3"/>
+   <path class="ink" d="M92 380l22 92"/><path d="M22 400c6-40 36-54 62-52s54 24 56 56c-40-12-78-12-118-4Z" fill="#ee6f9e"/><path d="M84 348c-20 12-30 30-30 46 10-2 20-3 30-3Zm0 0c18 14 26 30 28 45-8-1-17-2-26-2Z" fill="#fffaf4"/>
+   <g transform="translate(250 422)"><path d="M0 0l22 36h62" fill="none" stroke="#0f8c96" stroke-width="12" stroke-linejoin="round"/><path class="ink" d="M24 38L10 56M72 38l12 18"/></g>
+   <path class="ink" d="M64 90q10-10 18 0 8-10 18 0M112 66q7-7 13 0 6-7 13 0"/>
+  </svg>
+  <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#fbd9df" stroke="#b92f62" stroke-width="1.5"/><path id="o" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0" fill="none"/><text font-size="11" font-weight="700" letter-spacing="2" fill="#b92f62"><textPath href="#o" textLength="262">SAVE THE DATE • ILHABELA SP •</textPath></text><text x="60" y="71" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="34" fill="#b92f62">vem!</text></svg>
+  <figcaption class="cap"><span>a ilha</span><span>litoral norte, SP</span></figcaption>
+  <svg class="stk sway" style="left:-28px;bottom:-34px;width:104px;color:#0d5f6b" viewBox="0 0 120 150" aria-hidden="true"><use href="#palm"/></svg>
+ </figure>
+</header>
+
+<div class="ribbon" aria-hidden="true"><div id="rib"></div></div>
+
+<section class="count wave" id="contagem"><div class="wrap">
+ <p class="cap">Até 05 de março de 2027 · horário de Brasília</p>
+ <h2 id="ct">Nosso verão <em>está chegando!</em></h2>
+ <div class="clock"><div><b id="cd">–</b><span class="cap">dias</span></div><div><b id="ch">–</b><span class="cap">horas</span></div><div><b id="cm">–</b><span class="cap">min</span></div><div><b id="cs">–</b><span class="cap">seg</span></div></div>
+</div></section>
+
+<section id="roteiro" class="v1"><div class="wrap">
+ <p class="cap">Diário de viagem</p>
+ <h2>Sugestão de <em>roteiro</em></h2>
+ <p class="lead">Our little summer getaway: três dias, sol, praia e boas memórias. 💗</p>
+ <div class="dpills" id="dp" role="group" aria-label="Escolher o dia"><button data-i="0" aria-current="true">Sex 05</button><button data-i="1">Sáb 06</button><button data-i="2">Dom 07</button></div>
+ <div class="diary" id="diary">
+  <article class="day d1 rv"><div class="n">05</div><h3>Chegar</h3><p class="cap">🌙 Sexta-feira · chegada e boas-vindas</p>
+   <p style="margin-top:12px">Cada um chega no seu horário, sem programação obrigatória: atravessar a balsa, parar para comer e seguir para o hotel. Lá é fazer o check-in, descansar ou encontrar quem já chegou.</p>
+   <details><summary>Onde comer no caminho</summary><p><b>Sotaque Smoked:</b> hambúrgueres e sanduíches defumados.</p><p><b>Pizzaria Elite:</b> para economizar e dividir com os amigos.</p><p><b>Restaurante Cacau:</b> refeição tradicional.</p><p><b>Pizzaria Marguerita:</b> outra opção de pizza.</p></details>
+   <p class="note">Sextou! Cheguem com calma, se acomodem e aproveitem o início do nosso final de semana. Não teremos horário obrigatório para essa noite.</p></article>
+  <article class="day d2 rv"><div class="n">06</div><h3>Ficar</h3><p class="cap">☀️ Sábado · praia e comemoração</p>
+   <ol class="tl"><li><b>8h–10h</b><span>Café da manhã no hotel</span></li><li><b>10h30</b><span>Saída para a praia</span></li><li><b>11h–14h</b><span>Praia do Julião: mar, fotos, conversas e diversão</span></li><li><b>14h30</b><span>Almoço, organizado livremente</span></li><li><b>16h</b><span>Volta ao hotel: piscina e descanso</span></li><li><b>18h–19h30</b><span>Banho, produção e looks</span></li><li><b>19h30</b><span>Saída para o jantar de aniversário</span></li></ol>
+   <details><summary>Opções de jantar</summary><p><b>Lenha e Sabor:</b> rodízio de pizzas, descontraído para reunir todo mundo.</p><p><b>Segundo restaurante:</b> a escolher pelo grupo, para quem preferir outra experiência.</p><p>Depois, centrinho de Ilhabela ou descanso no hotel, conforme a disposição.</p></details>
+   <p class="note">Nosso dia principal! Preparem os looks, os óculos de sol e a câmera, porque teremos praia, piscina e jantar de aniversário!</p></article>
+  <article class="day d3 rv"><div class="n">07</div><h3>Voltar</h3><p class="cap">🌊 Domingo · despedida</p>
+   <ol class="tl"><li><b>8h–10h</b><span>Café da manhã no hotel</span></li><li><b>10h–10h30</b><span>Piscina ou visita rápida à Praia da Feiticeira</span></li><li><b>11h</b><span>Check-out, com as malas já prontas</span></li><li><b>12h30–14h</b><span>Almoço livre pela região</span></li><li><b>Depois</b><span>Volta para casa, conforme o horário de cada um e a balsa</span></li></ol>
+   <p class="note">Tudo que é bom passa rápido! Vamos aproveitar as últimas horinhas, tirar mais algumas fotos e voltar para casa com boas lembranças.</p></article>
+ </div>
+ <p class="fine">Os horários são sugestões para organizar o grupo e podem mudar. A ideia é aproveitar sem pressão. Restaurantes (reservas e horários) e acesso às praias serão confirmados mais perto da viagem.</p>
+</div></section>
+
+<section class="place wave" id="hotel"><div class="wrap split">
+ <div class="rv">
+  <p class="cap">Onde a gente fica</p>
+  <h2>Feiticeira <em>Praia Hotel</em></h2>
+  <dl class="facts">
+   <div><dt class="cap">Destino</dt><dd>Ilhabela, SP</dd></div><div><dt class="cap">Duração</dt><dd>2 noites</dd></div>
+   <div><dt class="cap">Check-in</dt><dd>05/03/2027, a partir das 14h</dd></div><div><dt class="cap">Check-out</dt><dd>07/03/2027, às 11h</dd></div>
+  </dl>
+  <p style="margin-top:16px"><b>VELINN Feiticeira Praia Hotel</b><br>R. Helena Alves de Carvalho, 238, Portinho, Ilhabela/SP</p>
+  <div class="row">
+   <a class="btn hot" target="_blank" rel="noopener" href="https://velinn.com/feiticeira-praia-hotel-ilhabela/">Site oficial e fotos</a>
+   <a class="btn" target="_blank" rel="noopener" href="https://www.instagram.com/feiticeirapraiahotel/">Instagram</a>
+   <a class="btn" target="_blank" rel="noopener" href="https://velinnfeiticeirapraiahotel.velinn.com/Booking/IndexMobile?companyId=5cf54404ab41d42a28be75da&amp;checkin=05%2F03%2F2027&amp;checkout=07%2F03%2F2027&amp;adults=2&amp;children=0&amp;utm_source=googlehotel&amp;language=pt">Página de reserva</a>
+   <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Velinn+Feiticeira+Praia+Hotel+Ilhabela">Abrir mapa</a>
+  </div>
+ </div>
+ <div class="collage">
+  <figure class="frame f1 rv"><span class="tape"></span><img src="./piscina.jpg" alt="Piscina e fachada do hotel"><figcaption>a piscina</figcaption></figure>
+  <figure class="frame f2 rv"><img src="./aerea.jpg" alt="Vista aérea do hotel entre as árvores" loading="lazy"><figcaption>nossa base</figcaption></figure>
+  <figure class="frame f2 rv"><img src="./cafe.jpg" alt="Mesa de bolos no café da manhã" loading="lazy"><figcaption>café da manhã</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="quartos"><div class="wrap">
+ <p class="cap">Hospedagem · 2 noites · 05 a 07/03/2027</p>
+ <h2>Escolha <em>seu cantinho</em></h2>
+ <div class="tabs" role="group" aria-label="Filtrar quartos"><button class="btn" data-f="all" aria-pressed="true">Todos</button><button class="btn" data-f="casal" aria-pressed="false">Casal / dupla</button><button class="btn" data-f="grupo" aria-pressed="false">Grupo / família</button></div>
+ <div id="rooms"></div>
+ <div class="payband rv">
+  <div class="totals"><div><span class="cap">9 quartos, sem taxa</span><b>R$ 6.404,28</b></div><div><span class="cap">Taxa de serviço 10%</span><b>R$ 640,43</b></div><div><span class="cap">Total com a taxa</span><b>R$ 7.044,71</b></div></div>
+  <p style="margin-top:18px">A taxa de serviço de 10% é uma contribuição <b>opcional, mas recomendada</b>, em reconhecimento ao trabalho dos funcionários do hotel.</p>
+  <p style="margin-top:8px"><b>Como pagar:</b> 50% de entrada para garantir o quarto e o restante no check-in, em até 3x no cartão, sem juros.</p>
+ </div>
+ <p class="fine">Metragem e camas vêm de páginas de divulgação; confira no site do hotel.</p>
+</div></section>
+
+<section class="finder2 wave" id="meuquarto"><div class="wrap split">
+ <div class="rv"><p class="cap">Lista de hóspedes</p><h2>Qual é <em>o meu quarto?</em></h2></div>
+ <form class="ticket rv" id="look">
+  <label class="cap">Primeiro nome<input name="n" required maxlength="60" autocomplete="given-name"></label>
+  <label class="cap">Sobrenome<input name="s" required maxlength="80" autocomplete="family-name"></label>
+  <div class="row"><button class="btn hot" id="lbtn" type="submit" disabled>Ver meu quarto</button></div>
+  <div id="qres" aria-live="polite"></div>
+ </form>
+</div></section>
+
+<section class="deadline wave" id="prazo"><div class="wrap"><div class="box rv">
+ <p class="script" style="font-size:32px;color:var(--teal)">Atenção, xuxus!</p>
+ <h3>Confirmem até domingo, 06 de dezembro de 2026</h3>
+ <p>Esse prazo é muito importante para que eu consiga organizar e garantir os quartos com o hotel. Depois dessa data, não consigo garantir a disponibilidade das acomodações.</p>
+ <p id="left" aria-live="off"></p>
+</div></div></section>
+
+<section class="finder wave" id="confirmar"><div class="wrap split">
+ <div class="rv">
+  <p class="cap">Confirmação</p><h2>Vem <em>com a gente?</em></h2>
+  <p style="margin-top:20px">Como funciona o pagamento 💗 Eu vou pagar o hotel para garantir nossos quartos, então combinamos assim:</p>
+  <ol class="how">
+   <li><b>50% do valor</b> garantem o quarto, nos valores que aparecem em cada card.</li>
+   <li>Os outros <b>50% ficam para o dia do check-in</b>, em até 3x no cartão, sem juros.</li>
+   <li>O ideal é pagar a entrada <b>já agora</b>. Se não conseguir, me avise: posso adiantar para vocês e a entrada pode ser paga <b>até 20/12</b>, mas isso precisa ser combinado comigo antes.</li>
+  </ol>
+  <p style="margin-top:14px">Confirme só se tiver certeza de que vai, porque a sua confirmação é o que eu uso para garantir a hospedagem. Se surgir um imprevisto, ou qualquer dúvida sobre os valores, é só me chamar que a gente resolve junto.</p>
+  <p class="note" id="how"></p>
+ </div>
+ <form class="ticket rv" id="form">
+  <label class="cap">Primeiro nome<input name="n" required maxlength="60" autocomplete="given-name"></label>
+  <label class="cap">Sobrenome<input name="s" required maxlength="80" autocomplete="family-name"></label>
+  <div class="row"><button class="btn" id="ver-quartos" type="button" disabled>Ver quartos disponíveis</button></div>
+  <label class="cap">Quarto desejado<select name="q" id="sel" aria-describedby="status-quartos" required disabled><option value="">Escolha</option></select></label>
+  <p class="note" id="status-quartos" aria-live="polite"></p>
+  <div id="live">
+  <label class="cap">E-mail<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+  <label class="cap">WhatsApp com DDD<input name="zap" type="tel" inputmode="numeric" pattern="[0-9]{10,13}" title="Digite de 10 a 13 dígitos, incluindo o DDD." required autocomplete="tel"></label>
+  <label class="cap">Forma de pagamento<select name="pag" id="pag" required><option value="">Escolha</option></select></label>
+  </div>
+  <input class="trap" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label class="check" style="margin-top:22px"><input type="checkbox" name="aceite" required><span>Li e estou de acordo com as condições de reserva e pagamento. Entendo que minha confirmação será utilizada para garantir a hospedagem e que, em caso de imprevistos, precisarei conversar diretamente com a organizadora.</span></label>
+  <div class="row"><button class="btn hot" id="send" type="submit" disabled>Enviar confirmação</button></div>
+  <div id="result" aria-live="polite"></div>
+ </form>
+</div></section>
+
+<section id="dicas"><div class="wrap">
+ <p class="cap">Antes de ir</p><h2>Na mala <em>e na cabeça</em></h2>
+ <div class="tips rv"><div><i>👙</i>Roupas de banho</div><div><i>🧴</i>Protetor solar</div><div><i>🦟</i>Repelente da ilha</div><div><i>👗</i>Roupas leves</div><div><i>✨</i>Look para o jantar</div><div><i>🪪</i>Documentos pessoais</div><div><i>🔌</i>Carregador</div><div><i>🧺</i>Itens pessoais</div></div>
+ <p style="margin-top:34px;max-width:720px"><b>Viagem:</b> 05 a 07/03/2027. Check-in em 05/03 a partir das 14h e check-out em 07/03 às 11h.<br><b>Balsa:</b> a chegada é pela travessia São Sebastião–Ilhabela. Confira horários e filas perto do dia e saia com folga.</p>
+ <div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Velinn+Feiticeira+Praia+Hotel+Ilhabela">Hotel no mapa</a></div>
+</div></section>
+
+<section class="bug wave v1" id="borrachudos"><div class="wrap">
+ <p class="cap">Atenção, xuxus!</p>
+ <h2>Ilha dos <em>borrachudos</em> 🦟</h2>
+ <p class="big">Em Ilhabela eles aparecem de verdade, principalmente no começo da manhã e no fim da tarde. Repelente não é opcional: é item de mala!</p>
+ <div class="grid">
+  <div><h4>O repelente da ilha</h4><p>O mais conhecido por lá é o <b>Citroilha</b>, criado em Ilhabela. Vale levar um ou procurar assim que chegar.</p></div>
+  <div><h4>Repelente forte</h4><p>Procure no rótulo <b>icaridina</b> ou <b>DEET</b>. Os de supermercado fraquinhos podem não dar conta dos borrachudos.</p></div>
+  <div><h4>Como se proteger</h4><p>Passe antes de sair, reaplique depois do mar e da piscina, e capriche nos pés, tornozelos e braços. Roupa leve cobrindo ajuda.</p></div>
+  <div><h4>Se pinicar</h4><p>A picada coça e pode inchar. Evite coçar, e se a reação for forte, procure um profissional de saúde.</p></div>
+ </div>
+ <p class="fine">Dicas gerais, que não substituem orientação de saúde. Siga sempre o rótulo do produto, principalmente para crianças.</p>
+</div></section>
+</main>
+
+<footer class="wave v1"><div class="wrap"><h2>Te vejo <em>na ilha.</em></h2><p class="cap" style="margin-top:34px">05 — 07 março 2027 · Ilhabela, SP</p></div></footer>
+
+<script>
+/* ====== EDITAR AQUI ====== */
+// price = centavos sem taxa; tax = centavos com a taxa de 10%
+const ROOMS=[
+ {id:'jr',type:'casal',name:'Júnior Flexível',unit:'Júnior',qty:3,who:'2 adultos por quarto',price:60590,tax:66649,info:'18 m² · térreo · cama de casal',beds:[2],c:'#bfe3f2',ph:['jr']},
+ {id:'std',type:'casal',name:'Standard Flexível',unit:'Standard',qty:3,who:'2 adultos por quarto',price:63661,tax:70027,info:'18 m² · andar superior · casal ou 2 solteiros',beds:[1,1],c:'#5cc6df',ph:['std']},
+ {id:'duplo',type:'grupo',name:'Duplo Standard Flexível',unit:'Duplo Standard',qty:1,who:'1 adulto + 1 criança',price:66815,tax:73497,info:'18 m² · sacada · queen + solteiro',beds:[2,1],c:'#fbd9df',ph:['duplo']},
+ {id:'fam4',type:'grupo',name:'Família Flexível, 4 pessoas',unit:'Família 4 pessoas',qty:1,who:'4 pessoas',price:100430,tax:110473,info:'35 m² · sacada · casal + bicama',beds:[2,1,1],c:'#ee6f9e',ph:['fam1','fam2']},
+ {id:'fam3',type:'grupo',name:'Família Flexível, 3 adultos',unit:'Família 3 adultos',qty:1,who:'3 adultos',price:100430,tax:110473,info:'35 m² · sacada · casal + bicama',beds:[2,1,1],c:'#f4e7d3',ph:['fam1','fam2']},
+];
+const $=i=>document.getElementById(i);
+const brl=c=>(c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const units=r=>Array.from({length:r.qty},(_,i)=>r.qty>1?`${r.unit} 0${i+1}`:r.unit);
+function bedArt(r){
+ const w=r.beds.reduce((a,b)=>a+(b==2?112:70)+18,-18);let x=(320-w)/2,s='';
+ r.beds.forEach(b=>{const bw=b==2?112:70;
+  s+=`<rect x="${x}" y="44" width="${bw}" height="128" rx="14" fill="#fffaf4" stroke="#b92f62" stroke-width="2"/><path d="M${x} 94q${bw/2} 16 ${bw} -4v68q0 14-14 14H${x+14}q-14 0-14-14Z" fill="${r.c=='#fbd9df'?'#ee6f9e':'#fbd9df'}" stroke="#b92f62" stroke-width="2"/>`;
+  for(let i=0;i<b;i++)s+=`<rect x="${x+10+i*50}" y="54" width="${b==2?42:50}" height="24" rx="12" fill="#fff" stroke="#b92f62" stroke-width="2"/>`;
+  x+=bw+18});
+ return `<svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="${r.c}"/><path d="M20 34q8-9 16 0t16 0M268 28q8-9 16 0t16 0" fill="none" stroke="#fffaf4" stroke-width="3"/>${s}</svg>`;
+}
+const card=r=>`<article class="room rv"><div class="top">${r.ph.length?`<div class="${r.ph.length>1?'duo':''}">${r.ph.map(f=>`<img src="./${f}.jpg" alt="${r.name}" loading="lazy">`).join('')}</div>`:bedArt(r)}<span class="qty cap">${r.qty} ${r.qty>1?'quartos':'quarto'}</span></div><div class="body"><h4>${r.name}</h4><p class="script" style="font-size:23px;color:var(--teal)">${r.who}</p><p class="cap">${r.info}</p><div class="units">${units(r).map(u=>`<span>${u}</span>`).join('')}</div><div><div class="price">${brl(r.price)}</div><p class="cap">por quarto · 2 noites · sem taxa</p></div><div class="pay"><div><span>Com 10% opcional</span><strong>${brl(r.tax)}</strong></div><div><span>Entrada (50%)</span><strong>${brl(Math.round(r.price/2))}</strong></div><div><span>No check-in, até 3x sem juros</span><strong>${brl(r.price-Math.round(r.price/2))}</strong></div></div>${r.extra?`<ul class="extra">${r.extra.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></article>`;
+$('rooms').innerHTML=[['casal','Para casal ou dupla'],['grupo','Para grupo e família']].map(([t,l])=>`<div class="group" data-g="${t}"><h3>${l}</h3><div class="cards">${ROOMS.filter(r=>r.type==t).map(card).join('')}</div></div>`).join('');
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(o=>o.setAttribute('aria-pressed',o==b));document.querySelectorAll('[data-g]').forEach(g=>{g.hidden=b.dataset.f!='all'&&g.dataset.g!=b.dataset.f;g.querySelectorAll('.rv').forEach(c=>c.classList.add('in'))})});
+
+// roteiro: pílulas de dia acompanham o deslize
+(()=>{const d=$('diary'),bs=[...document.querySelectorAll('#dp button')];
+ const mark=i=>bs.forEach((b,k)=>b.setAttribute('aria-current',k==i));
+ bs.forEach(b=>b.onclick=()=>{const c=d.children[+b.dataset.i];d.scrollTo({left:c.offsetLeft-(d.clientWidth-c.offsetWidth)/2,behavior:'smooth'});mark(+b.dataset.i)});
+ d.addEventListener('scroll',()=>{const m=d.scrollLeft+d.clientWidth/2;let best=0;[...d.children].forEach((c,i)=>{if(Math.abs(c.offsetLeft+c.offsetWidth/2-m)<Math.abs(d.children[best].offsetLeft+d.children[best].offsetWidth/2-m))best=i});mark(best)},{passive:true})})();
+
+// contagens
+const parts=ms=>{const d=Math.max(0,ms)/1000|0;return[d/86400|0,d/3600%24|0,d/60%60|0,d%60]};
+const T=new Date('2027-03-05T00:00:00-03:00').getTime();
+function tick(){
+ const now=Date.now();
+ if(now>=T)$('ct').textContent='Chegou o dia!';
+ parts(T-now).forEach((v,i)=>$(['cd','ch','cm','cs'][i]).textContent=String(v).padStart(2,'0'));
+}
+tick();setInterval(tick,1000);
+$('rib').innerHTML='praia &nbsp;✿&nbsp; piscina &nbsp;✿&nbsp; comidinhas &nbsp;✿&nbsp; risadas &nbsp;✿&nbsp; 05 a 07 de março &nbsp;✿&nbsp; '.repeat(8);
+
+// envelope guiado pela rolagem
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches||innerHeight<520;
+const clamp=v=>Math.min(1,Math.max(0,v)),ease=v=>v*v*(3-2*v),seg=(p,a,b)=>ease(clamp((p-a)/(b-a)));
+function scene(){
+ const o=$('convite'),st=$('stage'),p=clamp((scrollY-o.offsetTop+45)/(o.offsetHeight-st.offsetHeight))*1;
+ const q=scrollY<4?0:p;
+ const flap=seg(q,.04,.28),rise=seg(q,.28,.5),grow=seg(q,.5,.72);
+ $('flap').style.transform=`rotateX(${flap*180}deg)`;$('flap').style.zIndex=flap>.5?1:5;
+ $('seal').style.opacity=1-clamp(flap*3);$('seal').style.pointerEvents=flap>.1?'none':'auto';
+ const L=$('letter'),H=st.offsetHeight,lh=L.offsetHeight;
+ // sobe de dentro do envelope e depois vem para a frente
+ const inside=H*.54+lh*.2,up=H*.36,mid=H*.5+18;
+ const y=inside+(up-inside)*rise+(mid-up)*grow,sc=.55+.15*rise+.3*grow;
+ L.style.visibility=rise>0?'visible':'hidden';
+ L.style.transform=`translate(-50%,${y-H*.5-lh/2}px) scale(${sc})`;
+ L.style.zIndex=grow>.15?10:3;
+ L.style.clipPath=grow>0?'none':`inset(0 0 ${(1-rise)*65}% 0)`;
+ $('env').style.transform=`translate(-50%,-50%) translateY(${grow*H*.4}px)`;$('env').style.opacity=1-grow*.75;
+ $('etitle').style.opacity=1-seg(q,.2,.36);$('hint').style.opacity=1-clamp(q*8);
+}
+if(still)document.documentElement.classList.add('static');
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+ const links=[...document.querySelectorAll('nav a')],spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});links.forEach(a=>spy.observe($(a.hash.slice(1))));
+}
+if(!still){let w=0;const go=()=>{if(!w)w=requestAnimationFrame(()=>{w=0;scene()})};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);scene();
+ $('seal').onclick=()=>{const o=$('convite');scrollTo({top:o.offsetTop+(o.offsetHeight-$('stage').offsetHeight)*.86,behavior:'smooth'})}}
+</script>
+<script src="config.js"></script>
+<script src="reservas.js"></script>
+</body></html>
