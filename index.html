@@ -5,6 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ILHA CLUB — Summer Birthday 2027</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap">
 <style>
 :root{--blush:#fbd9df;--gum:#ee6f9e;--berry:#b92f62;--sky:#bfe3f2;--pool:#5cc6df;--teal:#0f8c96;--deep:#0d5f6b;--sand:#f4e7d3;--white:#fffaf4;--cherry:#d63a3a;--lime:#d3dc8c;--ink:#3b2a35;
@@ -281,7 +282,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
  <symbol id="shades" viewBox="0 0 130 60" overflow="visible"><path class="cut" d="M6 14h52q4 36-26 36T6 14ZM72 14h52q4 36-26 36T72 14ZM58 20q7-8 14 0"/><path d="M10 18h44q0 28-22 28T10 18ZM76 18h44q0 28-22 28T76 18Z" fill="#5cc6df"/><path class="l" d="M6 14h52q4 36-26 36T6 14ZM72 14h52q4 36-26 36T72 14ZM58 20q7-8 14 0M18 24l8-3M84 24l8-3"/></symbol>
 </svg>
 
-<nav class="cap" aria-label="Seções"><strong>Ilha Club</strong><a href="#convite">Convite</a><a href="#contagem">Contagem</a><a href="#hotel">Hotel</a><a href="#quartos">Quartos</a><a href="#meuquarto">Meu quarto</a><a href="#confirmar">Confirmar</a><a href="#dicas">Dicas</a></nav>
+<nav class="cap" aria-label="Seções"><strong>Ilha Club</strong><a href="#convite">Convite</a><a href="#contagem">Contagem</a><a href="#hotel">Hotel</a><a href="#quartos">Quartos</a><a href="#meuquarto">Meu quarto</a><a data-section="confirmar" href="./?secao=confirmar">Confirmar</a><a href="#dicas">Dicas</a></nav>
 
 <main>
 <section class="open" id="convite">
@@ -316,7 +317,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
   <h1><span class="a">um aniversário no</span><span>ILHA</span><span class="c">CLUB</span></h1>
   <div class="dates"><b>05—07</b><div class="cap">março 2027<br>Ilhabela, SP</div></div>
   <p style="margin-top:22px;max-width:430px;font-size:19px">Três dias de mar, piscina e gente querida. <em style="font-size:28px">Você está na lista.</em></p>
-  <div class="row"><a class="btn hot" href="#quartos">Ver quartos e valores</a><a class="btn" href="#confirmar">Confirmar presença</a></div>
+  <div class="row"><a class="btn hot" href="#quartos">Ver quartos e valores</a><a class="btn" data-section="confirmar" href="./?secao=confirmar">Confirmar presença</a></div>
  </div>
  <figure class="poster rv">
   <svg viewBox="0 0 400 480" role="img" aria-label="Ilustração de praia com sol, montanhas, mar, veleiro e guarda-sol">
@@ -538,11 +539,12 @@ function scene(){
 if(still)document.documentElement.classList.add('static');
 if('IntersectionObserver'in window){document.documentElement.classList.add('js');
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
- const links=[...document.querySelectorAll('nav a')],spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});links.forEach(a=>spy.observe($(a.hash.slice(1))));
+ const links=[...document.querySelectorAll('nav a')],sectionId=a=>a.dataset.section||a.hash.slice(1),spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',sectionId(a)===e.target.id))}),{rootMargin:'-45% 0px -50%'});links.forEach(a=>spy.observe($(sectionId(a))));
 }
 if(!still){let w=0;const go=()=>{if(!w)w=requestAnimationFrame(()=>{w=0;scene()})};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);scene();
  $('seal').onclick=()=>{const o=$('convite');scrollTo({top:o.offsetTop+(o.offsetHeight-$('stage').offsetHeight)*.86,behavior:'smooth'})}}
 </script>
 <script src="config.js"></script>
 <script src="reservas.js"></script>
+<script src="confirmar.js"></script>
 </body></html>
