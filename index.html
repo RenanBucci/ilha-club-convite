@@ -456,10 +456,6 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
 <section id="quartos"><div class="wrap">
  <p class="cap">Hospedagem · 2 noites · 05 a 07/03/2027</p>
  <h2>Escolha <em>seu cantinho</em></h2>
- <div class="add-guest-card">
-  <div><h3>Quer adicionar alguém?</h3><p>Cadastre a pessoa e escolha o tipo de quarto para ela.</p></div>
-  <button class="btn hot" id="open-guest" type="button" aria-haspopup="dialog" disabled>Adicionar pessoa</button>
- </div>
  <dialog class="guest-dialog" id="guest-dialog" aria-labelledby="guest-title">
   <div class="guest-dialog-head">
    <h3 id="guest-title">Adicionar pessoa</h3>
@@ -517,6 +513,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
   <p style="margin-top:14px">Confirme só se tiver certeza de que vai, porque a sua confirmação é o que eu uso para garantir a hospedagem. Se surgir um imprevisto, ou qualquer dúvida sobre os valores, é só me chamar que a gente resolve junto.</p>
   <p class="note" id="how"></p>
  </div>
+ <div>
  <form class="ticket rv" id="form">
   <label class="cap">Primeiro nome<input name="n" required maxlength="60" autocomplete="given-name"></label>
   <label class="cap">Sobrenome (opcional)<input name="s" maxlength="80" autocomplete="family-name"></label>
@@ -533,6 +530,11 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
   <div class="row"><button class="btn hot" id="send" type="submit" disabled>Enviar confirmação</button></div>
   <div id="result" aria-live="polite"></div>
  </form>
+ <div class="add-guest-card">
+  <div><h3>Quer adicionar alguém?</h3><p>Cadastre a pessoa e escolha o tipo de quarto para ela.</p></div>
+  <button class="btn hot" id="open-guest" type="button" aria-haspopup="dialog" disabled>Adicionar pessoa</button>
+ </div>
+ </div>
 </div></section>
 
 <section id="dicas"><div class="wrap">
