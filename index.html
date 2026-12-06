@@ -150,9 +150,6 @@ nav a:hover,nav a.on{border-color:var(--gum)}
 .price{font:400 52px/1 var(--d);color:var(--berry)}
 .pay{border-top:1.5px dashed var(--gum);padding-top:12px;margin-top:auto}
 .pay div{display:flex;justify-content:space-between;gap:10px}
-.payband{background:var(--deep);color:var(--white);padding:30px;border-radius:28px;margin-top:50px}
-.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.totals b{display:block;font:400 clamp(30px,4vw,48px)/1.1 var(--d);color:var(--blush)}
 /* prazo */
 .deadline{--bg:var(--gum);color:#fff;text-align:center}
 .deadline .box{background:var(--white);color:var(--ink);max-width:760px;margin:auto;padding:40px 22px;border-radius:40px;outline:3px dashed var(--white);outline-offset:9px}
@@ -180,7 +177,7 @@ footer h2 em{color:var(--blush)}
 
 /* ===== letra da 1ª versão, depois da abertura ===== */
 .v1{--b:'Bricolage Grotesque',system-ui,sans-serif;font-family:var(--b)}
-.v1 h2,.v1 h3,.v1 h4,.v1 .price,.v1 .totals b,.v1 .clock b,.v1 .facts dd,.v1 .day .n{font-family:var(--b);font-weight:800;letter-spacing:-.035em;line-height:.95}
+.v1 h2,.v1 h3,.v1 h4,.v1 .price,.v1 .clock b,.v1 .facts dd,.v1 .day .n{font-family:var(--b);font-weight:800;letter-spacing:-.035em;line-height:.95}
 .v1 .facts dd{letter-spacing:-.01em;line-height:1.15}
 .v1 em,.v1 .script,.v1 .lead,.v1 .note,.v1 .frame figcaption{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
 .v1 em{font-size:1em}
@@ -271,7 +268,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
 .bug .grid p{font-size:16px}
 .bug .big{font:italic 400 clamp(24px,5vw,34px)/1.2 'Instrument Serif',serif;margin-top:18px;max-width:720px}
 .bug .fine{color:#fffaf4}
-@media(max-width:820px){.hero,.split,.diary{grid-template-columns:1fr}.d2,.d3{margin-top:0}.diary .day{margin-top:0}.totals{grid-template-columns:1fr}.stamp{width:96px;height:96px;right:-4px}section{padding:70px 0}.open{padding:0}.hero{padding-top:50px}.deskonly{display:none}}
+@media(max-width:820px){.hero,.split,.diary{grid-template-columns:1fr}.d2,.d3{margin-top:0}.diary .day{margin-top:0}.stamp{width:96px;height:96px;right:-4px}section{padding:70px 0}.open{padding:0}.hero{padding-top:50px}.deskonly{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -441,15 +438,6 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
  <h2>Escolha <em>seu cantinho</em></h2>
  <div class="tabs" role="group" aria-label="Filtrar quartos"><button class="btn" data-f="all" aria-pressed="true">Todos</button><button class="btn" data-f="casal" aria-pressed="false">Casal / dupla</button><button class="btn" data-f="grupo" aria-pressed="false">Grupo / família</button></div>
  <div id="rooms"></div>
- <div class="payband rv">
-  <div class="totals">
-   <div><span class="cap" id="total-quartos-label"></span><b id="total-quartos"></b></div>
-   <div><span class="cap">Taxa de serviço 10%</span><b id="total-taxa"></b></div>
-   <div><span class="cap">Total com a taxa</span><b id="total-com-taxa"></b></div>
-  </div>
-  <p style="margin-top:18px">A taxa de serviço de 10% é uma contribuição <b>opcional, mas recomendada</b>, em reconhecimento ao trabalho dos funcionários do hotel.</p>
-  <p style="margin-top:8px"><b>Como pagar:</b> 50% de entrada para garantir o quarto e o restante no check-in, em até 3x no cartão, sem juros.</p>
- </div>
  <p class="fine">Metragem e camas vêm de páginas de divulgação; confira no site do hotel.</p>
 </div></section>
 
@@ -538,15 +526,6 @@ const ROOMS=[
 const $=i=>document.getElementById(i);
 const brl=c=>(c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const units=r=>Array.from({length:r.qty},(_,i)=>r.qty>1?`${r.unit} 0${i+1}`:r.unit);
-const totais=ROOMS.reduce((total,room)=>({
- quartos:total.quartos+room.qty,
- preco:total.preco+room.qty*room.price,
- comTaxa:total.comTaxa+room.qty*room.tax,
-}),{quartos:0,preco:0,comTaxa:0});
-$('total-quartos-label').textContent=totais.quartos+' quartos, sem taxa';
-$('total-quartos').textContent=brl(totais.preco);
-$('total-taxa').textContent=brl(totais.comTaxa-totais.preco);
-$('total-com-taxa').textContent=brl(totais.comTaxa);
 function bedArt(r){
  const w=r.beds.reduce((a,b)=>a+(b==2?112:70)+18,-18);let x=(320-w)/2,s='';
  r.beds.forEach(b=>{const bw=b==2?112:70;
