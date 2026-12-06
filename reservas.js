@@ -129,8 +129,8 @@
     const { n, s } = origem.elements;
     if (!n.reportValidity() || !s.reportValidity()) return;
     const nome = { n: n.value.trim(), s: s.value.trim() };
-    if (!nome.n || !nome.s) {
-      mensagemConsulta('Informe seu primeiro nome e sobrenome.');
+    if (!nome.n) {
+      mensagemConsulta('Informe seu primeiro nome.');
       return;
     }
     for (const formulario of [busca, form]) {

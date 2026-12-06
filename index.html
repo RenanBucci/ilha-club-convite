@@ -445,7 +445,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
  <div class="rv"><p class="cap">Lista de hóspedes</p><h2>Qual é <em>o meu quarto?</em></h2></div>
  <form class="ticket rv" id="look">
   <label class="cap">Primeiro nome<input name="n" required maxlength="60" autocomplete="given-name"></label>
-  <label class="cap">Sobrenome<input name="s" required maxlength="80" autocomplete="family-name"></label>
+  <label class="cap">Sobrenome (opcional)<input name="s" maxlength="80" autocomplete="family-name"></label>
   <div class="row"><button class="btn hot" id="lbtn" type="submit" disabled>Ver meu quarto</button></div>
   <div id="qres" aria-live="polite"></div>
  </form>
@@ -472,7 +472,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
  </div>
  <form class="ticket rv" id="form">
   <label class="cap">Primeiro nome<input name="n" required maxlength="60" autocomplete="given-name"></label>
-  <label class="cap">Sobrenome<input name="s" required maxlength="80" autocomplete="family-name"></label>
+  <label class="cap">Sobrenome (opcional)<input name="s" maxlength="80" autocomplete="family-name"></label>
   <div class="row"><button class="btn" id="ver-quartos" type="button" disabled>Ver quartos disponíveis</button></div>
   <label class="cap">Quarto desejado<select name="q" id="sel" aria-describedby="status-quartos" required disabled><option value="">Escolha</option></select></label>
   <p class="note" id="status-quartos" aria-live="polite"></p>
@@ -584,6 +584,6 @@ if(!still){let w=0;const go=()=>{if(!w)w=requestAnimationFrame(()=>{w=0;scene()}
  $('seal').onclick=()=>{const o=$('convite');scrollTo({top:o.offsetTop+(o.offsetHeight-$('stage').offsetHeight)*.86,behavior:'smooth'})}}
 </script>
 <script src="config.js"></script>
-<script src="reservas.js"></script>
+<script src="reservas.js?v=2"></script>
 <script src="confirmar.js"></script>
 </body></html>
