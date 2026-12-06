@@ -221,6 +221,9 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
 /* fotos */
 .room .top .duo{display:grid;grid-template-columns:1fr 1fr;gap:3px;aspect-ratio:16/10}
 .room .top .duo img{height:100%;min-height:0;aspect-ratio:auto}
+.room .top .trio{grid-template-rows:repeat(2,minmax(0,1fr))}
+.room .top .trio img:first-child{grid-row:span 2}
+.beaches .map svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 10px 30px rgba(58,42,48,.12)}.beaches .bch{align-items:center;gap:28px}.beaches h3{font-size:22px}.beaches p{margin-top:10px}
 .frame img{height:auto}
 .collage{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center}
 .collage .frame{position:relative;width:auto;left:auto;right:auto;top:auto;bottom:auto}
@@ -282,7 +285,7 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
  <symbol id="shades" viewBox="0 0 130 60" overflow="visible"><path class="cut" d="M6 14h52q4 36-26 36T6 14ZM72 14h52q4 36-26 36T72 14ZM58 20q7-8 14 0"/><path d="M10 18h44q0 28-22 28T10 18ZM76 18h44q0 28-22 28T76 18Z" fill="#5cc6df"/><path class="l" d="M6 14h52q4 36-26 36T6 14ZM72 14h52q4 36-26 36T72 14ZM58 20q7-8 14 0M18 24l8-3M84 24l8-3"/></symbol>
 </svg>
 
-<nav class="cap" aria-label="Seções"><strong>Ilha Club</strong><a href="#convite">Convite</a><a href="#contagem">Contagem</a><a href="#hotel">Hotel</a><a href="#quartos">Quartos</a><a href="#meuquarto">Meu quarto</a><a data-section="confirmar" href="./?secao=confirmar">Confirmar</a><a href="#dicas">Dicas</a></nav>
+<nav class="cap" aria-label="Seções"><strong>Ilha Club</strong><a href="#convite">Convite</a><a href="#contagem">Contagem</a><a href="#hotel">Hotel</a><a href="#praias">Praias</a><a href="#quartos">Quartos</a><a href="#meuquarto">Meu quarto</a><a data-section="confirmar" href="./?secao=confirmar">Confirmar</a><a href="#dicas">Dicas</a></nav>
 
 <main>
 <section class="open" id="convite">
@@ -391,13 +394,59 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
  </div>
 </div></section>
 
+<section class="beaches" id="praias"><div class="wrap">
+ <p class="cap">Perto do hotel</p>
+ <h2>As praias <em>da nossa base</em></h2>
+ <div class="split bch">
+  <figure class="rv map"><svg viewBox="0 0 360 540" role="img" aria-label="Mapa ilustrativo: do centrinho da Vila, ao norte, até o hotel e as praias do sul de Ilhabela">
+   <rect width="360" height="540" rx="22" fill="#fffaf4"/>
+   <path d="M0 0H150C120 70 170 110 140 170C112 230 150 270 128 330C108 390 150 440 120 540H0Z" fill="#bfe3f2"/>
+   <path d="M150 0C120 70 170 110 140 170C112 230 150 270 128 330C108 390 150 440 120 540" fill="none" stroke="#5cc6df" stroke-width="5" stroke-linecap="round"/>
+   <text x="42" y="300" fill="#2b7c8f" font-size="15" font-style="italic" transform="rotate(-90 42 300)" text-anchor="middle">mar</text>
+   <path d="M205 62C230 150 240 210 232 262" fill="none" stroke="#c9b9a6" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+   <path d="M232 262C228 340 220 420 200 500" fill="none" stroke="#c9b9a6" stroke-width="3" stroke-linecap="round"/>
+   <g font-size="13" fill="#3a2a30" font-family="inherit">
+    <circle cx="157" cy="62" r="7" fill="#ee6f9e"/><text x="172" y="58" font-weight="700">Centrinho (Vila)</text><text x="172" y="75" font-size="11" fill="#7a6a62">à noite a gente vai pra lá</text>
+    <circle cx="136" cy="226" r="6" fill="#5cc6df"/><text x="150" y="214">Oscar e Portinho</text><text x="150" y="231" font-size="11" fill="#7a6a62">uns 15 min a pé</text>
+    <circle cx="129" cy="305" r="9" fill="#2b9bb5" stroke="#fff" stroke-width="2.5"/><text x="146" y="301" font-weight="700">Praia da Feiticeira</text><text x="146" y="318" font-size="11" fill="#7a6a62">~800 m do hotel (trilha curta)</text>
+    <circle cx="118" cy="382" r="6" fill="#5cc6df"/><text x="132" y="380">Praia do Julião</text><text x="132" y="396" font-size="11" fill="#7a6a62">poucos min de carro</text>
+    <circle cx="110" cy="462" r="6" fill="#5cc6df"/><text x="124" y="460">Praia do Curral</text><text x="124" y="476" font-size="11" fill="#7a6a62">poucos min de carro</text>
+   </g>
+   <path d="M232 262C214 280 178 296 140 305" fill="none" stroke="#ee6f9e" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+   <g transform="translate(232 262)"><circle r="17" fill="#ee6f9e" stroke="#fff" stroke-width="3"/><text y="6" text-anchor="middle" font-size="17">🏨</text></g>
+   <text x="252" y="258" font-size="13" font-weight="700" fill="#3a2a30">Nosso hotel</text>
+   <text x="252" y="274" font-size="11" fill="#7a6a62">Portinho/Feiticeira</text>
+   <rect x="196" y="130" width="150" height="46" rx="12" fill="#fff" stroke="#ee6f9e" stroke-dasharray="4 4"/>
+   <text x="271" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#3a2a30">hotel ⇄ centrinho</text>
+   <text x="271" y="167" text-anchor="middle" font-size="12" fill="#3a2a30">~5 km · ~15 min de carro</text>
+   <text x="180" y="528" text-anchor="middle" font-size="10" fill="#9a8f86">mapa ilustrativo, sem escala</text>
+  </svg></figure>
+  <div class="rv">
+   <ul class="how">
+    <li><b>Praia da Feiticeira:</b> a mais perto, uns 800 m do hotel. Mar calmo, sem quiosques, ótima pra relaxar.</li>
+    <li><b>Oscar e Portinho:</b> uns 15 minutos a pé.</li>
+    <li><b>Julião e Curral:</b> poucos minutos de carro, na mesma estrada do sul.</li>
+    <li><b>Centrinho (Vila):</b> cerca de 5 km, uns 15 minutos de carro. Pode variar com o trânsito da alta temporada.</li>
+   </ul>
+   <h3 style="margin-top:22px">Por que a Feiticeira e não o centro?</h3>
+   <p>As melhores praias de mar calmo da ilha ficam no sul, e o hotel está bem no meio delas. O centrinho é lindo, mas não tem praia pra banho, então todo dia começaria com estrada.</p>
+   <p>Por isso o combo é: <b>dia de praia e piscina por aqui</b> e <b>noite no centrinho</b>, de carro, pra jantar e passear. O melhor dos dois mundos 🌴</p>
+   <div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Velinn+Feiticeira+Praia+Hotel+Ilhabela">Ver no Google Maps</a></div>
+  </div>
+ </div>
+</div></section>
+
 <section id="quartos"><div class="wrap">
  <p class="cap">Hospedagem · 2 noites · 05 a 07/03/2027</p>
  <h2>Escolha <em>seu cantinho</em></h2>
  <div class="tabs" role="group" aria-label="Filtrar quartos"><button class="btn" data-f="all" aria-pressed="true">Todos</button><button class="btn" data-f="casal" aria-pressed="false">Casal / dupla</button><button class="btn" data-f="grupo" aria-pressed="false">Grupo / família</button></div>
  <div id="rooms"></div>
  <div class="payband rv">
-  <div class="totals"><div><span class="cap">9 quartos, sem taxa</span><b>R$ 6.404,28</b></div><div><span class="cap">Taxa de serviço 10%</span><b>R$ 640,43</b></div><div><span class="cap">Total com a taxa</span><b>R$ 7.044,71</b></div></div>
+  <div class="totals">
+   <div><span class="cap" id="total-quartos-label"></span><b id="total-quartos"></b></div>
+   <div><span class="cap">Taxa de serviço 10%</span><b id="total-taxa"></b></div>
+   <div><span class="cap">Total com a taxa</span><b id="total-com-taxa"></b></div>
+  </div>
   <p style="margin-top:18px">A taxa de serviço de 10% é uma contribuição <b>opcional, mas recomendada</b>, em reconhecimento ao trabalho dos funcionários do hotel.</p>
   <p style="margin-top:8px"><b>Como pagar:</b> 50% de entrada para garantir o quarto e o restante no check-in, em até 3x no cartão, sem juros.</p>
  </div>
@@ -480,6 +529,8 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
 const ROOMS=[
  {id:'jr',type:'casal',name:'Júnior Flexível',unit:'Júnior',qty:3,who:'2 adultos por quarto',price:60590,tax:66649,info:'18 m² · térreo · cama de casal',beds:[2],c:'#bfe3f2',ph:['jr']},
  {id:'std',type:'casal',name:'Standard Flexível',unit:'Standard',qty:3,who:'2 adultos por quarto',price:63661,tax:70027,info:'18 m² · andar superior · casal ou 2 solteiros',beds:[1,1],c:'#5cc6df',ph:['std']},
+ {id:'conforto',type:'casal',name:'Conforto Flexível',unit:'Conforto',qty:2,who:'2 adultos por quarto',price:73538,tax:80892,info:'Café da manhã · Wi-Fi · estacionamento rotativo',beds:[2],c:'#ffd9a8',ph:['conforto1','conforto2']},
+ {id:'queen',type:'casal',name:'Queen Flexível',unit:'Queen',qty:2,who:'2 adultos por quarto',price:98355,tax:108191,info:'Cama queen · café da manhã e Wi-Fi',beds:[2],c:'#c9e8c0',ph:['queen1','queen2','queen3']},
  {id:'duplo',type:'grupo',name:'Duplo Standard Flexível',unit:'Duplo Standard',qty:1,who:'1 adulto + 1 criança',price:66815,tax:73497,info:'18 m² · sacada · queen + solteiro',beds:[2,1],c:'#fbd9df',ph:['duplo']},
  {id:'fam4',type:'grupo',name:'Família Flexível, 4 pessoas',unit:'Família 4 pessoas',qty:1,who:'4 pessoas',price:100430,tax:110473,info:'35 m² · sacada · casal + bicama',beds:[2,1,1],c:'#ee6f9e',ph:['fam1','fam2']},
  {id:'fam3',type:'grupo',name:'Família Flexível, 3 adultos',unit:'Família 3 adultos',qty:1,who:'3 adultos',price:100430,tax:110473,info:'35 m² · sacada · casal + bicama',beds:[2,1,1],c:'#f4e7d3',ph:['fam1','fam2']},
@@ -487,6 +538,15 @@ const ROOMS=[
 const $=i=>document.getElementById(i);
 const brl=c=>(c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const units=r=>Array.from({length:r.qty},(_,i)=>r.qty>1?`${r.unit} 0${i+1}`:r.unit);
+const totais=ROOMS.reduce((total,room)=>({
+ quartos:total.quartos+room.qty,
+ preco:total.preco+room.qty*room.price,
+ comTaxa:total.comTaxa+room.qty*room.tax,
+}),{quartos:0,preco:0,comTaxa:0});
+$('total-quartos-label').textContent=totais.quartos+' quartos, sem taxa';
+$('total-quartos').textContent=brl(totais.preco);
+$('total-taxa').textContent=brl(totais.comTaxa-totais.preco);
+$('total-com-taxa').textContent=brl(totais.comTaxa);
 function bedArt(r){
  const w=r.beds.reduce((a,b)=>a+(b==2?112:70)+18,-18);let x=(320-w)/2,s='';
  r.beds.forEach(b=>{const bw=b==2?112:70;
@@ -495,7 +555,7 @@ function bedArt(r){
   x+=bw+18});
  return `<svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="${r.c}"/><path d="M20 34q8-9 16 0t16 0M268 28q8-9 16 0t16 0" fill="none" stroke="#fffaf4" stroke-width="3"/>${s}</svg>`;
 }
-const card=r=>`<article class="room rv"><div class="top">${r.ph.length?`<div class="${r.ph.length>1?'duo':''}">${r.ph.map(f=>`<img src="./${f}.jpg" alt="${r.name}" loading="lazy">`).join('')}</div>`:bedArt(r)}<span class="qty cap">${r.qty} ${r.qty>1?'quartos':'quarto'}</span></div><div class="body"><h4>${r.name}</h4><p class="script" style="font-size:23px;color:var(--teal)">${r.who}</p><p class="cap">${r.info}</p><div class="units">${units(r).map(u=>`<span>${u}</span>`).join('')}</div><div><div class="price">${brl(r.price)}</div><p class="cap">por quarto · 2 noites · sem taxa</p></div><div class="pay"><div><span>Com 10% opcional</span><strong>${brl(r.tax)}</strong></div><div><span>Entrada (50%)</span><strong>${brl(Math.round(r.price/2))}</strong></div><div><span>No check-in, até 3x sem juros</span><strong>${brl(r.price-Math.round(r.price/2))}</strong></div></div>${r.extra?`<ul class="extra">${r.extra.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></article>`;
+const card=r=>`<article class="room rv"><div class="top">${r.ph.length?`<div class="${r.ph.length>2?'duo trio':r.ph.length>1?'duo':''}">${r.ph.map(f=>`<img src="./${f}.jpg" alt="${r.name}" loading="lazy">`).join('')}</div>`:bedArt(r)}<span class="qty cap">${r.qty} ${r.qty>1?'quartos':'quarto'}</span></div><div class="body"><h4>${r.name}</h4><p class="script" style="font-size:23px;color:var(--teal)">${r.who}</p><p class="cap">${r.info}</p><div class="units">${units(r).map(u=>`<span>${u}</span>`).join('')}</div><div><div class="price">${brl(r.price)}</div><p class="cap">por quarto · 2 noites · sem taxa</p></div><div class="pay"><div><span>Com 10% opcional</span><strong>${brl(r.tax)}</strong></div><div><span>Entrada (50%)</span><strong>${brl(Math.round(r.price/2))}</strong></div><div><span>No check-in, até 3x sem juros</span><strong>${brl(r.price-Math.round(r.price/2))}</strong></div></div>${r.extra?`<ul class="extra">${r.extra.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></article>`;
 $('rooms').innerHTML=[['casal','Para casal ou dupla'],['grupo','Para grupo e família']].map(([t,l])=>`<div class="group" data-g="${t}"><h3>${l}</h3><div class="cards">${ROOMS.filter(r=>r.type==t).map(card).join('')}</div></div>`).join('');
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(o=>o.setAttribute('aria-pressed',o==b));document.querySelectorAll('[data-g]').forEach(g=>{g.hidden=b.dataset.f!='all'&&g.dataset.g!=b.dataset.f;g.querySelectorAll('.rv').forEach(c=>c.classList.add('in'))})});
 
