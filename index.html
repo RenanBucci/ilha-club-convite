@@ -135,6 +135,26 @@ nav a:hover,nav a.on{border-color:var(--gum)}
 /* quartos */
 .tabs{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0}
 .tabs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+ .add-guest-card{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:24px 0;padding:20px 24px;border:2px solid var(--blush);border-radius:24px;background:#fff}
+ .add-guest-card h3{font-size:clamp(23px,4vw,32px);margin-bottom:5px}
+ .add-guest-card .btn{flex-shrink:0}
+ .guest-dialog{width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:clamp(16px,4vw,28px);border:2px solid var(--gum);border-radius:24px;background:var(--white);color:var(--ink)}
+ .guest-dialog::backdrop{background:rgba(27,29,42,.64)}
+ .guest-dialog h3{font-size:clamp(24px,5vw,34px)}
+ .guest-dialog-head,.guest-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+ .guest-dialog .guest-names{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin:18px 0}
+ .guest-names input{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid var(--teal);border-radius:10px;font:inherit;color:var(--ink);background:#fff}
+ .guest-options{border:0;padding:0;min-inline-size:0}
+ .guest-options legend{font-weight:700;margin-bottom:8px}
+ .guest-room-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px}
+ .guest-room{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid var(--teal);border-radius:12px;background:#fff;cursor:pointer}
+ .guest-room:has(input:checked){outline:2px solid var(--teal);outline-offset:-2px;background:var(--blush)}
+ .guest-room:has(input:disabled){border-color:var(--blush);cursor:default}
+ .guest-room input{accent-color:var(--teal);flex:none}
+ .guest-room img{width:48px;height:48px;object-fit:cover;border-radius:7px;flex:none}
+ .guest-room small{display:block}
+ .guest-actions{margin-top:16px;justify-content:flex-end}
+ .guest-status:not(:empty){margin-top:12px}
 .group{margin-top:44px}
 .group>h3{font-size:clamp(32px,5vw,50px);border-bottom:2px dashed var(--gum);padding-bottom:12px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:30px;margin-top:28px}
@@ -436,6 +456,33 @@ nav strong,.ribbon div,.script,.note,em,.lead,.letter .bye,.hero h1 .a,.v1 .lett
 <section id="quartos"><div class="wrap">
  <p class="cap">Hospedagem · 2 noites · 05 a 07/03/2027</p>
  <h2>Escolha <em>seu cantinho</em></h2>
+ <div class="add-guest-card">
+  <div><h3>Quer adicionar alguém?</h3><p>Cadastre a pessoa e escolha o tipo de quarto para ela.</p></div>
+  <button class="btn hot" id="open-guest" type="button" aria-haspopup="dialog" disabled>Adicionar pessoa</button>
+ </div>
+ <dialog class="guest-dialog" id="guest-dialog" aria-labelledby="guest-title">
+  <div class="guest-dialog-head">
+   <h3 id="guest-title">Adicionar pessoa</h3>
+   <button class="btn" id="close-guest" type="button">Fechar</button>
+  </div>
+  <form id="guest-form">
+   <div class="guest-names">
+    <label>Primeiro nome<input name="n" required maxlength="60" autocomplete="off" autofocus></label>
+    <label>Sobrenome (opcional)<input name="s" maxlength="80" autocomplete="off"></label>
+   </div>
+   <fieldset class="guest-options">
+    <legend>Tipo de quarto</legend>
+    <div class="guest-room-list" id="guest-rooms"></div>
+   </fieldset>
+   <p class="guest-status" id="guest-rooms-status" role="status"></p>
+   <div class="guest-actions">
+    <button class="btn" id="reload-guest-rooms" type="button" hidden>Tentar novamente</button>
+    <button class="btn hot" id="save-guest" type="submit" disabled>Salvar pessoa</button>
+   </div>
+  </form>
+  <p class="guest-status" id="guest-status" role="status"></p>
+  <a class="btn hot" id="guest-confirm" href="#confirmar" hidden>Ir para confirmação</a>
+ </dialog>
  <div class="tabs" role="group" aria-label="Filtrar quartos"><button class="btn" data-f="all" aria-pressed="true">Todos</button><button class="btn" data-f="casal" aria-pressed="false">Casal / dupla</button><button class="btn" data-f="grupo" aria-pressed="false">Grupo / família</button></div>
  <div id="rooms"></div>
  <p class="fine">Metragem e camas vêm de páginas de divulgação; confira no site do hotel.</p>
@@ -584,6 +631,6 @@ if(!still){let w=0;const go=()=>{if(!w)w=requestAnimationFrame(()=>{w=0;scene()}
  $('seal').onclick=()=>{const o=$('convite');scrollTo({top:o.offsetTop+(o.offsetHeight-$('stage').offsetHeight)*.86,behavior:'smooth'})}}
 </script>
 <script src="config.js"></script>
-<script src="reservas.js?v=2"></script>
+<script src="reservas.js?v=3"></script>
 <script src="confirmar.js"></script>
 </body></html>
