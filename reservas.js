@@ -13,7 +13,7 @@
     'Entrada de 50% agora e o restante no check-in, em até 3x no cartão sem juros',
     'Entrada de 50% até 20/12 (vamos combinar) e o restante no check-in, em até 3x no cartão sem juros',
   ];
-  const prazo = new Date('2026-12-06T23:59:59-03:00').getTime();
+  const prazo = new Date('2026-12-09T23:59:59-03:00').getTime();
   let consulta = 0;
   let carregando = false;
   let enviando = false;
@@ -39,6 +39,8 @@
       formulario.elements.n.disabled = enviando;
       formulario.elements.s.disabled = enviando;
     }
+    for (const input of $('companheiros').querySelectorAll('input')) input.disabled = enviando;
+    $('add-companion').disabled = enviando || $('companheiros').querySelectorAll('input').length >= 3;
     for (const campo of ['email', 'zap', 'pag', 'aceite']) {
       form.elements[campo].disabled = !configurado || enviando;
     }
@@ -188,6 +190,7 @@
         quarto,
         email: campos.get('email').trim(),
         whatsapp: campos.get('zap').trim(),
+        acompanhantes: campos.getAll('acompanhante').map(nome => nome.trim()).filter(Boolean),
         forma_de_pagamento: campos.get('pag'),
         aceite: form.elements.aceite.checked,
         site: campos.get('site'),
@@ -239,117 +242,20 @@
     if (!enviando) $('result').replaceChildren();
   };
 
-  const adicionar = $('open-guest');
-  const dialogo = $('guest-dialog');
-  const fechar = $('close-guest');
-  const cadastro = $('guest-form');
-  const lista = $('guest-rooms');
-  const statusLista = $('guest-rooms-status');
-  const statusCadastro = $('guest-status');
-  const recarregar = $('reload-guest-rooms');
-  const salvar = $('save-guest');
-  const confirmarCadastro = $('guest-confirm');
-  let salvando = false;
-
-  async function listarOpcoes() {
-    lista.replaceChildren();
-    salvar.disabled = true;
-    recarregar.hidden = true;
-    statusLista.textContent = 'Consultando disponibilidade…';
-    try {
-      const resposta = await api({ action: 'guest_rooms' });
-      if (!resposta.ok) throw new Error(resposta.error);
-      for (const quarto of ROOMS) {
-        const livres = resposta.rooms.find(room => room.id === quarto.id)?.units.filter(unit => unit.free).length || 0;
-        const opcao = document.createElement('label');
-        opcao.className = 'guest-room';
-        const radio = document.createElement('input');
-        radio.type = 'radio';
-        radio.name = 'categoria';
-        radio.value = quarto.id;
-        radio.required = true;
-        radio.disabled = !livres;
-        const foto = document.createElement('img');
-        foto.src = './' + quarto.ph[0] + '.jpg';
-        foto.alt = '';
-        const info = document.createElement('span');
-        const titulo = document.createElement('strong');
-        titulo.textContent = quarto.name;
-        const detalhe = document.createElement('small');
-        detalhe.textContent = quarto.who + ' · ' + brl(quarto.price) + ' sem taxa';
-        const vagas = document.createElement('small');
-        vagas.textContent = livres === 1 ? '1 unidade livre' : livres ? livres + ' unidades livres' : 'Sem unidades livres';
-        info.append(titulo, detalhe, vagas);
-        opcao.append(radio, foto, info);
-        lista.append(opcao);
-      }
-      salvar.disabled = !lista.querySelector('input:not([disabled])');
-      statusLista.textContent = salvar.disabled ? 'Nenhum quarto está disponível no momento.' : '';
-    } catch (_) {
-      statusLista.textContent = 'Não consegui consultar os quartos agora.';
-      recarregar.hidden = false;
-    }
-  }
-
-  adicionar.disabled = !configurado;
-  adicionar.onclick = () => {
-    cadastro.reset();
-    cadastro.hidden = false;
-    confirmarCadastro.hidden = true;
-    statusCadastro.textContent = '';
-    dialogo.showModal();
-    listarOpcoes();
-  };
-  fechar.onclick = () => dialogo.close();
-  dialogo.oncancel = e => {
-    if (salvando) e.preventDefault();
-  };
-  cadastro.oninput = () => {
-    if (!salvando) statusCadastro.textContent = '';
-  };
-  recarregar.onclick = listarOpcoes;
-  cadastro.onsubmit = async e => {
-    e.preventDefault();
-    if (salvando || salvar.disabled) return;
-    const { n, s, categoria } = cadastro.elements;
-    const nome = { n: n.value.trim(), s: s.value.trim() };
-    if (!nome.n) {
-      statusCadastro.textContent = 'Informe o primeiro nome da pessoa.';
-      n.focus();
-      return;
-    }
-
-    salvando = fechar.disabled = salvar.disabled = true;
-    const quartos = lista.closest('fieldset');
-    n.disabled = s.disabled = quartos.disabled = true;
-    statusCadastro.textContent = 'Salvando pessoa…';
-    try {
-      const resposta = await api({ action: 'add_guest', ...nome, categoria: categoria.value });
-      if (resposta.ok) {
-        cadastro.hidden = true;
-        statusCadastro.textContent = 'Pessoa adicionada! Para reservar o quarto, complete a confirmação.';
-        confirmarCadastro.hidden = false;
-        confirmarCadastro.onclick = () => {
-          if (!enviando) {
-            form.elements.n.value = nome.n;
-            form.elements.s.value = nome.s;
-            atualizarNome(form, busca);
-          }
-          dialogo.close();
-          if (!enviando) consultar(form);
-        };
-        confirmarCadastro.focus();
-      } else {
-        statusCadastro.textContent = resposta.error || 'Não foi possível adicionar a pessoa.';
-        if (resposta.motivo === 'ocupado') await listarOpcoes();
-      }
-    } catch (_) {
-      statusCadastro.textContent = 'Não recebi a resposta do servidor. Tente novamente com o mesmo nome.';
-    } finally {
-      salvando = fechar.disabled = false;
-      n.disabled = s.disabled = quartos.disabled = false;
-      salvar.disabled = !lista.querySelector('input:not([disabled])');
-    }
+  $('add-companion').onclick = () => {
+    const campos = $('companheiros').querySelectorAll('input');
+    if (campos.length >= 3) return;
+    const label = document.createElement('label');
+    label.className = 'cap';
+    label.textContent = 'Nome do acompanhante (opcional)';
+    const input = document.createElement('input');
+    input.name = 'acompanhante';
+    input.maxLength = 141;
+    input.autocomplete = 'off';
+    label.append(input);
+    $('companheiros').append(label);
+    input.focus();
+    $('add-companion').disabled = campos.length + 1 >= 3;
   };
 
   for (const pagamento of pagamentos) form.elements.pag.add(new Option(pagamento, pagamento));
